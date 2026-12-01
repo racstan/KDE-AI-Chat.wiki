@@ -1,0 +1,1 @@
+[Repository](https://github.com/racstan/KDE-AI-Chat) · [Releases](https://github.com/racstan/KDE-AI-Chat/releases) · [Issues](https://github.com/racstan/KDE-AI-Chat/issues) · [Changelog](https://github.com/racstan/KDE-AI-Chat/blob/master/changelog.md) · [Privacy](Privacy)
